@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🛍 Product Catalog</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🛒 ShopShelf</h1>
+    <h2 style="color:black">Organize. Track. Manage.</h2>
+  </header>
+
+  <section class="form-container">
+    <input id="name" placeholder="Product Name">
+    <input id="price" type="number" min="0.01" step="0.01" placeholder="Price (₹)">
+    <input id="category" placeholder="Category">
+    <input id="description" placeholder="Description">
+    <button onclick="addProduct()">➕ Add Product</button>
+  </section>
+
+  <section class="filter-bar">
+    <input id="search" placeholder="🔍 Search by name or category" oninput="searchProducts()">
+  </section>
+
+  <section id="product-list" class="grid"></section>
+
+  <footer>
+    <p>📦 Built with Flask, MongoDB & JavaScript</p>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>
